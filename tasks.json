@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Space Mission (MSYS2 UCRT64, SDL3)",
+      "type": "shell",
+      "command": "bash",
+      "args": ["${workspaceFolder}/build_ucrt64.sh"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"],
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
